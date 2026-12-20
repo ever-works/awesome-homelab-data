@@ -1,0 +1,12 @@
+name: "ZeroLog Migrate"
+description: "VMware ESXi to Proxmox VE migration toolkit with a client-side WebAssembly planner (RVTools XLSX/CSV and VMX parsing, N+1 cluster placement, wave planning, zero uploads) and a local Rust CLI/runner for cold and CBT warm migrations without proprietary VDDK. Open-source under the MIT license."
+source_url: "https://github.com/ZerologCH/zerolog-migrate"
+category: "Hypervisors & Operating Systems"
+tags:
+  - "open-source"
+  - "virtualization"
+  - "docker"
+  - "homelab"
+  - "free"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Repository: <https://github.com/ZerologCH/zerolog-migrate>\n- Browser Planner: <https://zerolog.ch/migrate/>\n\nLicense: MIT.\n"
+updated_at: "2026-12-20 09:35"
