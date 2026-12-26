@@ -1,0 +1,10 @@
+name: Upwatchly
+description: Host monitoring for Linux and Windows with an outbound Go agent and a hosted dashboard.
+source_url: "https://upwatchly.com/monitoring/server/"
+category: "Monitoring & Dashboards"
+tags:
+  - linux
+  - monitoring
+icon_url: "https://upwatchly.com/favicon-96x96.png"
+markdown: "## Overview\n\nUpwatchly collects CPU, memory, disk and network metrics from a Linux or Windows host. The agent sends reports to a hosted dashboard over an outbound connection, so the home network needs no inbound monitoring port.\n\n## Setup\n\nRun the [MIT-licensed agent](https://github.com/upWatchly/metrics-agent) as a Linux service, a Docker container or a Windows service. The dashboard requires an Upwatchly account and cannot be self-hosted.\n\n## Pricing\n\nThe free plan includes charts for one server and seven days of history. Server alerts require a [paid plan](https://upwatchly.com/pricing/).\n"
+updated_at: "2026-12-26 13:16"
