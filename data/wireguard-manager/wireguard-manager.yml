@@ -1,0 +1,12 @@
+name: "WireGuard Manager"
+description: "Hosted panel for multiple WireGuard servers and peers with automatic IP allocation, encrypted keys, .conf downloads and QR codes."
+source_url: "https://wg.vpnsmith.com/"
+category: "Networking & VPN"
+tags:
+  - "wireguard"
+  - "vpn"
+  - "freemium"
+  - "dashboard"
+icon_url: "https://icons.duckduckgo.com/ip3/wg.vpnsmith.com.ico"
+markdown: "## Overview\n\nWireGuard Manager is a hosted web panel for keeping several WireGuard servers and their peers in one place. It assigns peer IP addresses automatically, generates key pairs on the server and stores them encrypted at rest, and exports each server and peer as a .conf file or a QR code for the mobile apps.\n\n## Setup\n\nCreate an account, add a server with its endpoint and address range, then add peers. Download the server config to your own WireGuard host (VPS, router or homelab box) and scan the peer QR codes on phones. The panel only manages configuration files: the WireGuard tunnel itself runs on your machines. The panel is hosted and cannot be self-hosted.\n\n## Pricing\n\nThe free plan covers 1 server and 3 peers. [Pro](https://wg.vpnsmith.com/pricing) removes the limits for 9 EUR per month, with a 7-day trial.\n"
+updated_at: "2026-12-27 22:00"
