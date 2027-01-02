@@ -1,5 +1,5 @@
 name: "EntoWire"
-description: "EntoWire is an open-source, self-hosted WireGuard mesh VPN for individuals and small teams, with administrator-signed, device-verified ledger changes. Pricing model: free and open-source under GPL-3.0-or-later; no outside audit has been performed."
+description: "EntoWire is an open-source, self-hosted WireGuard mesh VPN for individuals and small teams, with administrator-signed, device-verified ledger changes."
 source_url: "https://entowire.com/"
 category: "Networking & VPN"
 tags:
@@ -7,7 +7,7 @@ tags:
   - "self-hosted"
   - "vpn"
   - "wireguard"
-  - "mesh"
+  - "networking"
 icon_url: "https://entowire.com/entowire-avatar.png"
-markdown: "## Pricing\n\nFree and open-source under GPL-3.0-or-later. No outside audit has been performed.\n\n## Links\n\n- Website: <https://entowire.com/>\n- Source: <https://codeberg.org/entowire/ento>\n- Protocol: <https://entowire.com/protocol>\n\nSubmitter affiliation: EntoWire. AI assistance was used to prepare this contribution; please review it before merging.\n"
+markdown: "## Pricing\n\nFree and open-source under GPL-3.0-or-later. No outside audit has been performed.\n\n## Links\n\n- Website: <https://entowire.com/>\n- Source: <https://codeberg.org/entowire/ento>\n- Protocol: <https://entowire.com/protocol>\n"
 updated_at: "2027-01-01 10:48"
